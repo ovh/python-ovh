@@ -28,9 +28,9 @@
 This module provides a simple python wrapper over the OVH REST API.
 It handles requesting credential, signing queries...
 
- - To get your API keys: https://auth.eu.ovhcloud.com/api/createApp/
+ - To get your API keys: https://auth.eu.ovhcloud.com/api/createApp
  - To get started with API:
- https://help.ovhcloud.com/csm/en-gb-api-getting-started-ovhcloud-api?id=kb_article_view&sysparm_article=KB0042784
+ https://docs.ovhcloud.com/en/guides/manage-and-operate/api/first-steps
 """
 
 import hashlib
@@ -81,7 +81,7 @@ TIMEOUT = 180
 OAUTH2_TOKEN_URLS = {
     "ovh-eu": "https://auth.eu.ovhcloud.com/oauth2/token",
     "ovh-ca": "https://auth.ca.ovhcloud.com/oauth2/token",
-    "ovh-us": "https://us.ovhcloud.com/auth/oauth2/token",
+    "ovh-us": "https://auth.us.ovhcloud.com/oauth2/token",
 }
 
 
